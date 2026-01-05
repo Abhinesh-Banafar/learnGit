@@ -32,3 +32,9 @@ how to check current time me konsi file kaha par hai means konsi file staging ar
 
 how to check when you made versions or commit anything and to check all commits
     - command --> git log
+
+now how to check what code was present in version1 or any version do this👇
+    - 1st use command --> git log
+    - 2nd copy version's id
+    - 3rd use command --> git checkout id(paste or write that id)
+
