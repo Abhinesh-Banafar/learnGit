@@ -30,3 +30,5 @@ how to create version in git?
 how to check current time me konsi file kaha par hai means konsi file staging area me hai & konsi untracked hai?
     - command --> git status
 
+how to check when you made versions or commit anything and to check all commits
+    - command --> git log
