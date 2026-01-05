@@ -1,0 +1,31 @@
+Git
+
+Git --> Git is a version control system, which helps you to track all the versions of your code. versions can be called working peice of code
+
+Distributed vcs --> Git is a distributed version control system which means kisi or ke system par likha code apne system par lake use karna without internet is called distributed vcs.
+
+Centrelised system --> means jiske system par code hai usi ke system par code karna hoga with his credentials & internet bhi chahiye hoga
+
+How to initialise Git repository?
+    - command --> git init
+
+how to check when & which changes you made in code?
+    - command --> ls -Force and dir -Force --> .git ki dikhegi jo track karti hai kab or kya change kara + dusri files bhi dikhti hai
+
+how to remove .git?
+    - command --> rm -Recurse -Force .git(file or folder's name)
+
+how to create version in git?
+    - 1st ek folder hoga jisme koi file hogi like: hello.txt & its content in it
+    - 2nd isko staging area me dalte hai
+        - how to add in staging area?
+            - command --> git add hello.txt  --> file name
+        - how to remove from staging area?
+            - command --> git rm --cached hello.txt --> file name
+    - 3rd how to create version of it?
+        - command --> git commit 
+        enter karne par vim editor khol deta agar isme kuch likhna hai like ye version kya hai to press "I"  & isse bahara nikalne ke liye press "esc" then type --> :wq(write & quite) then press "enter"
+
+how to check current time me konsi file kaha par hai?
+    - command --> git status
+
