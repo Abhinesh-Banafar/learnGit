@@ -72,3 +72,13 @@ now check origin set hua ya nahi
     - command --> git remote -v
 now github pe push karna hai to 
     - command --> git push origin master (jis bhi branch pe ho ya jis bhi branch se push kar rahe ho name wahi ayega & jo origin set kiya hai uss pe master branch ka code daldo)
+
+
+--------------------------------------------------------------------------------------- extra things -------------------------------------------------------------------------------
+
+how to make changes in someone's else repo
+    - 1st uss repo/code ko apne system pe lana hoga jise "FORK" kehte hain
+    - 2nd uss repo pe jane ke baad FORK ka option hoga side me 1 down arrow button hoga click it & create new FORK
+    FORK create hone par url me uske name ki jagah tumhara name aa jayega to check "code" ke option pe click karke "https" me url dikhega 
+    and copy that URL + new folder banake vs code me open karlo than apne system pe uska code lane ke liye use this command👇
+    - command --> git clone URL --> git clone likhne ke baad vo url paste kardo & enter
