@@ -81,4 +81,6 @@ how to make changes in someone's else repo
     - 2nd uss repo pe jane ke baad FORK ka option hoga side me 1 down arrow button hoga click it & create new FORK
     FORK create hone par url me uske name ki jagah tumhara name aa jayega to check "code" ke option pe click karke "https" me url dikhega 
     and copy that URL + new folder banake vs code me open karlo than apne system pe uska code lane ke liye use this command👇
-    - command --> git clone URL --> git clone likhne ke baad vo url paste kardo & enter
+    - command --> git clone URL --> git clone likhne ke baad vo url paste kardo & enter 
+    & git push karne ke baad jo bhi changes kiye honge vo user ke github par dikhenge but jisse clone kiya hai uske github pe nahi agar uske github pe bhi changes dikhne chahiye to 
+    "PULL REQUEST" karni hogi to tumhari github repo open karo and waha pe "open pull request" ka option hoga click it & merge it.
