@@ -35,6 +35,40 @@ how to check when you made versions or commit anything and to check all commits
 
 now how to check what code was present in version1 or any version do this👇
     - 1st use command --> git log
-    - 2nd copy version's id
+    - 2nd copy version's idwq
     - 3rd use command --> git checkout id(paste or write that id)
 
+now how to come back to current version
+    - git checkout master(master --> reference to latest version)
+
+how to delete latest commit
+    command --> git reset --hard HEAD~
+
+note : never make changes on master branch, suppose you have versions v1,v2,v3 these are master branch. will create another branch after master branch,MB production pe hoti means jo bhi code MB pe hoga latest vo hi live hoga so everybody can see.
+so MB se branch cut karke new branch banate hai like main,update branch
+
+how to create new branches
+    - git branch branchName
+    - git checkout branchName(newly created) --> will move us to that newly created branch
+    - shorthand way which will create new branch & will move us to that branch
+        - git checkout -b branchName
+
+how to check how many branches are present
+    - command --> git branch & jis bhi branch par hoge uska color green hoga
+
+now how to merge code to master branch after making changes
+    - 1st uss branch par jayo jisme merge karna hai for eg: master
+    - 2nd command --> git merge main/updates (uss branch ka name jisko merge karna hai)
+    - 3rd afer merging we can delete that new/temporary branch
+        - command --> git branch -D branchName
+
+what is merge conflict? 
+an event that occurs when git is unable to automatically combine changes from two different branches because both branches modified the same lines in the same file or one branch deleted a file that the other modified
+
+now jo bhi code kiya hai use github pe dalne ke liye github pe jake 1 repository banao
+& we set origin to link it with github repo eg: origin : https://github.com/your-username/learnGit
+now 1st add origin like this --> git remote add origin https://github.com/Abhinesh-Banafar/learnGit.git --> ye repo banane ke baad dikhega
+now check origin set hua ya nahi
+    - command --> git remote -v
+now github pe push karna hai to 
+    - command --> git push origin master (jis bhi branch pe ho ya jis bhi branch se push kar rahe ho name wahi ayega & jo origin set kiya hai uss pe master branch ka code daldo)
